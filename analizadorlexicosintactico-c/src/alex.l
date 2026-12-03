@@ -12,9 +12,9 @@
 
 delimitador    [ \t\r\n]+
 letra          [a-zA-Z]
-digito         [0-9]
+digito         [0-9]            
 entero         {digito}+
-real           {digito}+([.,]{digito}+)
+real           ({digito}+.{digito}|.{digito}+|{digito},{digito}+)     //Cambiado desde   real           {digito}+([.,]{digito}+)
 identificador  {letra}({letra}|{digito}|-)*
 
 %%
